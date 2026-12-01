@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-rnd-study
 title: R&D Study — question to published findings via the experiment-log state machine
 description: >-

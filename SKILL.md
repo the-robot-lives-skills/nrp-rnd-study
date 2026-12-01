@@ -8,7 +8,7 @@ description: Executable run plan that takes a research question to published fin
 Takes a question from "I wonder whether...?" to a defensible, publishable answer in one
 run — the research-and-development skill's six-phase workflow (Question / Hypothesis /
 Experiment Design / Data Collection / Analysis / Publication), promoted into an
-executable plan. The manifest (`plan.yaml`, `noizu.run-plan/v1`) is normative — this
+executable plan. The manifest (`plan.yaml`, `nrp.run-plan/v1`) is normative — this
 file orients; the runner executes from the manifest.
 
 ## The study shape (30 seconds)
